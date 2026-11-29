@@ -590,3 +590,8 @@
 - [ ] https://job-boards.greenhouse.io/goodwaygroup/jobs/5689230004 | Goodway Group | Media Director – Retail Media
 - [ ] https://jobs.lever.co/gr0/8acd4e5a-ff4f-4b56-8734-48d772ec552d | GR0 | Director, Amazon & Retail Media
 - [ ] https://job-boards.greenhouse.io/intercom/jobs/7482840 | Intercom | Head of Global Partnerships
+- [ ] https://jobs.lever.co/jobgether/fd5c70fd-c2eb-4e37-98a3-eaff8c3486c6 | Jobgether | Sr. Strategic Partnerships Manager
+- [ ] https://jobs.lever.co/jobgether/bc216180-dbf1-432a-9d25-a7c3feca01af | Jobgether | Partnerships Lead
+- [ ] https://jobs.lever.co/jobgether/e1e18024-e0d4-4128-92d5-64e0ac63d98f | Jobgether | Partnerships Lead
+- [ ] https://jobs.lever.co/jobgether/9f7d2836-cc3d-4bba-9596-9e7fce98c249 | Jobgether | Partnerships Lead
+- [ ] https://jobs.lever.co/jobgether/2c3fea20-bf2a-4551-9afa-986ced69b6aa | Jobgether | Sr. Director, Business Development
