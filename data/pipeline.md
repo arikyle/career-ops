@@ -590,3 +590,8 @@
 - [ ] https://job-boards.greenhouse.io/goodwaygroup/jobs/5689230004 | Goodway Group | Media Director – Retail Media
 - [ ] https://jobs.lever.co/gr0/8acd4e5a-ff4f-4b56-8734-48d772ec552d | GR0 | Director, Amazon & Retail Media
 - [ ] https://job-boards.greenhouse.io/intercom/jobs/7482840 | Intercom | Head of Global Partnerships
+
+- [ ] https://job-boards.greenhouse.io/mattermost/jobs/4751624008 | Mattermost | GTM Technology Lead
+- [ ] https://job-boards.greenhouse.io/maintainx/jobs/4743839007 | MaintainX | Director of GTM Strategy
+- [ ] https://job-boards.greenhouse.io/fleetio/jobs/4715988007 | Fleetio | Head of GTM Enablement
+- [ ] https://job-boards.greenhouse.io/muralhealth/jobs/4178602009 | Mural Health | Sr. Manager, Strategic Partnerships
