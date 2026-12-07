@@ -595,3 +595,7 @@
 - [ ] https://job-boards.greenhouse.io/maintainx/jobs/4743839007 | MaintainX | Director of GTM Strategy
 - [ ] https://job-boards.greenhouse.io/fleetio/jobs/4715988007 | Fleetio | Head of GTM Enablement
 - [ ] https://job-boards.greenhouse.io/muralhealth/jobs/4178602009 | Mural Health | Sr. Manager, Strategic Partnerships
+
+- [ ] https://job-boards.eu.greenhouse.io/amplemarket/jobs/4980097101 | Amplemarket | Head of Partnerships
+- [ ] https://wellfound.com/jobs/5097356-vp-partnerships | Pacvue | VP, Partnerships
+- [ ] https://careers.criteo.com/en/jobs/r20928/vice-president-business-development-retail-media/ | Criteo | VP Business Development, Retail Media Americas
