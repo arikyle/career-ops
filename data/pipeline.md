@@ -599,3 +599,12 @@
 - [ ] https://job-boards.eu.greenhouse.io/amplemarket/jobs/4980097101 | Amplemarket | Head of Partnerships
 - [ ] https://wellfound.com/jobs/5097356-vp-partnerships | Pacvue | VP, Partnerships
 - [ ] https://careers.criteo.com/en/jobs/r20928/vice-president-business-development-retail-media/ | Criteo | VP Business Development, Retail Media Americas
+
+- [ ] https://jobs.ashbyhq.com/singular/81182aa5-75be-49c0-8651-5c17b65ac1fb | Singular | Head of Partnerships North America
+- [ ] https://jobs.ashbyhq.com/scan-com/ce44c850-3a5d-4b78-ab6e-fdf38ab5770b | Scan.com | Head of Partnerships
+- [ ] https://jobs.ashbyhq.com/promise-studios/ce45d89c-6fb9-4112-be27-e67014a739c5 | Promise Studios | Head of Partnerships
+- [ ] https://jobs.ashbyhq.com/boam/71a789eb-1c98-4a91-a7a5-efb547f0b97e | Boam AI | Head of Partnerships & Client Delivery
+- [ ] https://jobs.ashbyhq.com/n8n/1049e2ca-c40d-472e-99f7-c51211a10796 | n8n | Head of Partnerships - EMEA & APAC
+- [ ] https://jobs.lever.co/AIFund/9b3531b5-0a9b-4464-9401-008823f97c6b | AI Fund | Senior Director, Strategic Partnerships & Enterprise Sales
+- [ ] https://jobs.lever.co/bluespace/9790356b-8525-4954-8435-e13f261a89c9 | BlueSpace | Director, Business Development & Strategic Partnerships
+- [ ] https://jobs.lever.co/objective/101480fe-2381-4843-85e8-f93cb915d894 | Objective Corporation | Director, Business Development, Channel & Alliances
